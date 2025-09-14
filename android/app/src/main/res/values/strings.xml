@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gott Sei Dank</string>
+    <string name="title_activity_main">Gott Sei Dank</string>
+    <string name="package_name">com.gottseidank.app</string>
+    <string name="custom_url_scheme">com.gottseidank.app</string>
+</resources>
